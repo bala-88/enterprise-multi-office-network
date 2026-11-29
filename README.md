@@ -1,3 +1,5 @@
+![network-topology](topology.png)
+
 # Enterprise Multi-Office Network – Cisco Packet Tracer
 
 ## Project Overview
